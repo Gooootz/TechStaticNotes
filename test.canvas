@@ -1,0 +1,6 @@
+{
+	"nodes":[
+		{"id":"dbf2d4bba0f4faf2","type":"text","text":" \n \n **Password for all seeded accounts:** `ClinicGenie#2026!`\n\n| Role / Scope             | Email                          |\n| ------------------------ | ------------------------------ |\n| **Platform Super Admin** | `processor@clinicgenie.local`  |\n| **Paw Print Admin**      | `admin@clinicgenie.local`      |\n| **Veterinarian**         | `vet@clinicgenie.local`        |\n| **Technician**           | `tech@clinicgenie.local`       |\n| **Front Desk**           | `front-desk@clinicgenie.local` |\n| **Billing**              | `billing@clinicgenie.local`    |\n\n\nano na","x":-600,"y":240,"width":448,"height":508}
+	],
+	"edges":[]
+}
